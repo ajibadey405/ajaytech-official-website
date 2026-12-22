@@ -1,0 +1,132 @@
+/* Ajaytech's logo PDF specifies navy, royal blue and sky blue as its core brand colors. */
+:root {
+  color-scheme: light;
+  --ink: #010b40;
+  --forest: #021e72;
+  --muted: #53647d;
+  --lime: #056bf1;
+  --paper: #ffffff;
+  --line: #dce5f2;
+  --brand-navy: #010b40;
+  --brand-blue: #021e72;
+  --brand-royal: #056bf1;
+  --brand-sky: #06aff2;
+  --brand-mist: #f0f7ff;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+body { color: var(--ink); background: #ffffff; }
+.site-header { background: #ffffff; border-bottom-color: #010b4014; }
+.brand-mark { display: block; width: 210px; height: auto; flex: 0 1 210px; overflow: hidden; border-radius: 0; background: transparent; }
+.brand-mark img { display: block; width: 100%; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+.brand-copy small { color: #53647d; }
+.main-nav > a.active:not(.button)::after { background: var(--brand-sky); }
+.button-dark, .button-green { background: var(--brand-blue); color: #ffffff; }
+.button-green:hover, .button-dark:hover { background: var(--brand-navy); }
+.button-lime { background: var(--brand-sky); color: var(--brand-navy); }
+.button-lime:hover { background: #35c0f5; }
+
+.hero { background: var(--brand-navy); }
+.hero h1 em, .difference-intro h2 em, .callout-inner h2 em { color: var(--brand-sky); }
+.eyebrow { color: #365889; }
+.eyebrow-pale { color: #d3e8ff; }
+.eyebrow-dot { background: var(--brand-sky); box-shadow: 0 0 0 5px rgb(6 175 242 / 20%); }
+.hero-note .note-line { background: var(--brand-sky); }
+.hero-stamp { border-color: rgb(6 175 242 / 70%); color: #d3e8ff; }
+.hero-stamp strong { color: #ffffff; }
+.hero-note, .scroll-hint { color: #d3e1f3; }
+.button-outline { border-color: rgb(255 255 255 / 65%); }
+
+.intro-section, .page-intro, .not-found { background: var(--brand-mist); }
+.intro-grid h2 span, .about-copy h2 span, .page-intro h1 em, .not-found h1 em { color: var(--brand-royal); }
+.intro-line { background: var(--brand-sky); }
+.intro-aside { border-left-color: #c9d9ed; color: var(--brand-blue); }
+.text-link { color: var(--brand-blue); }
+.service-card:hover { border-color: #9dc8f6; box-shadow: 0 14px 36px rgb(1 11 64 / 9%); }
+.service-icon, .projects-icon { background: #e8f4ff; color: var(--brand-blue); }
+
+.difference-section { background: var(--brand-blue); }
+.difference-intro p { color: #d2e0fa; }
+.benefit-row > span { color: var(--brand-sky); }
+.benefit-row p { color: #d2e0fa; }
+.benefit-row > svg { color: #9fdcff; }
+.work-section, .more-services, .contact-reassurance { background: #f4f8ff; }
+.work-art { background: #eaf3ff; }
+.work-orbit { border-color: #9bb9e7; }
+.work-center { background: var(--brand-navy); color: var(--brand-sky); }
+.work-caption { color: #3e5b87; }
+.callout-section { background: var(--brand-blue); }
+.callout-inner .eyebrow { color: #d2e0fa; }
+.callout-inner > p { color: #d2e0fa; }
+.callout-decoration { color: rgb(6 175 242 / 14%); }
+
+.site-footer { background: var(--brand-navy); }
+.footer-brand .brand-mark { width: 230px; padding: 8px; border-radius: 4px; background: #ffffff; }
+.footer-brand p, .footer-column > a, .footer-column > p { color: #c5d2e5; }
+.footer-column > span { color: #e2edff; }
+.footer-column > a:hover, .footer-column .footer-whatsapp { color: var(--brand-sky); }
+.footer-bottom { color: #b0bfd5; }
+.floating-whatsapp { background: var(--brand-blue); }
+
+.about-visual { position: relative; overflow: hidden; background: var(--brand-navy); }
+.about-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.about-visual::after { position: absolute; inset: 0; content: ''; background: linear-gradient(180deg, rgb(1 11 64 / 5%), rgb(1 11 64 / 80%)); }
+.about-visual > span { position: relative; z-index: 1; }
+.about-values span, .detail-list span { color: #263d61; }
+.about-values svg, .detail-list svg { color: var(--brand-royal); }
+.detail-copy h2 em { color: var(--brand-royal); }
+.detail-photo { width: 100%; min-height: 320px; max-height: 440px; object-fit: cover; }
+.more-service-links a:hover { border-color: #9dc8f6; }
+.projects-note { border-color: var(--line); }
+.contact-detail > span { color: #53647d; }
+.contact-detail > a, .contact-detail > p, .map-label { color: var(--brand-blue); }
+
+.menu-toggle:focus-visible, .button:focus-visible, a:focus-visible { outline-color: var(--brand-royal); }
+
+/* Project capabilities and detailed online services */
+.project-capabilities { background: #ffffff; }
+.capability-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.capability-card { overflow: hidden; border: 1px solid var(--line); background: #ffffff; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+.capability-card:hover { transform: translateY(-8px); border-color: #a9c9ef; box-shadow: 0 18px 45px rgb(1 11 64 / 12%); }
+.capability-image { position: relative; height: 210px; overflow: hidden; background: var(--brand-navy); }
+.capability-image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.72); transition: transform .55s ease, filter .35s ease; }
+.capability-card:hover .capability-image img { transform: scale(1.07); filter: saturate(1); }
+.capability-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgb(1 11 64 / 76%)); }
+.capability-image > span { position: absolute; z-index: 2; left: 18px; bottom: 18px; width: 43px; height: 43px; display: grid; place-items: center; border-radius: 50%; background: var(--brand-sky); color: var(--brand-navy); }
+.capability-image b { position: absolute; z-index: 2; right: 18px; bottom: 18px; color: #ffffff; font-size: 11px; letter-spacing: .12em; }
+.capability-copy { padding: 24px 22px 22px; }
+.capability-copy h3 { margin: 0 0 9px; font: 700 18px 'Manrope', sans-serif; letter-spacing: -.025em; }
+.capability-copy p { min-height: 62px; margin: 0 0 16px; color: #667793; font-size: 13px; line-height: 1.65; }
+.capability-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 19px; }
+.capability-tags span { padding: 6px 9px; border-radius: 999px; background: #edf5ff; color: var(--brand-blue); font-size: 9px; font-weight: 700; }
+.capability-link { display: inline-flex; align-items: center; gap: 7px; color: var(--brand-blue); font-size: 11px; font-weight: 700; }
+.capability-link svg { transition: transform .2s ease; }
+.capability-link:hover svg { transform: translate(3px, -3px); }
+
+.business-services { padding: 112px 0; background: #f3f7fc; }
+.business-service-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.business-service-card { min-height: 230px; padding: 25px; border: 1px solid #dce6f3; background: #ffffff; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.business-service-card:hover { transform: translateY(-5px); border-color: #a9c9ef; box-shadow: 0 16px 38px rgb(1 11 64 / 9%); }
+.business-service-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 17px; }
+.business-service-heading > span { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: #eaf4ff; color: var(--brand-blue); }
+.business-service-heading h3 { margin: 0; font: 700 17px 'Manrope', sans-serif; }
+.business-service-card ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 0; padding: 0; list-style: none; }
+.business-service-card li { display: flex; align-items: flex-start; gap: 8px; color: #3e5575; font-size: 12px; line-height: 1.55; }
+.business-service-card li svg { flex: 0 0 auto; margin-top: 2px; color: #1596df; }
+
+@media (max-width: 900px) {
+  .capability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capability-card { display: block; }
+  .capability-image { height: 180px; min-height: 0; }
+}
+@media (max-width: 700px) {
+  .capability-grid { grid-template-columns: 1fr; }
+  .project-capabilities, .business-services { padding: 76px 0; }
+  .capability-card { display: block; }
+  .capability-image { height: 210px; min-height: 0; }
+  .capability-copy p { min-height: 0; }
+  .business-service-grid { grid-template-columns: 1fr; }
+  .business-service-card ul { grid-template-columns: 1fr; }
+  .business-service-card { min-height: 0; }
+}
