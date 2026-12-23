@@ -4,8 +4,6 @@ import {
   ArrowDown, ArrowRight, ArrowUpRight, Check, Code2, Cpu, HardDrive,
   Laptop, LifeBuoy, Menu, Network, Printer, ShieldCheck, Smartphone, Sparkles, X, Zap,
 } from 'lucide-react';
-import logoImage from '../Capture.PNG';
-
 const whatsapp = 'https://wa.me/2348101846280';
 function getCurrentYear() {
   return new Date().getFullYear();
@@ -51,7 +49,7 @@ function Header() {
 }
 
 function BrandMark() {
-  return <span className="brand-mark"><img src={logoImage} alt="" /></span>;
+  return <span className="brand-mark"><img src="/Capture.PNG" alt="" /></span>;
 }
 
 function SectionHeading({ eyebrow, title, copy, light = false }) {
